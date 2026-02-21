@@ -1,0 +1,72 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.page{
+    width: 720px;
+    margin: 40px auto;
+    border: 1px solid #999;
+    padding: 35px 0 60px;
+    text-align: center;
+}
+
+h1{
+    font-size: 24px;
+    margin: 0 0 25px;
+}
+
+.board{
+    width: 260px;
+    margin: 0 auto;
+
+}
+
+
+.row{
+    display: flex;
+    justify-content: center;
+    gap:14px;
+    margin: 14px 0;
+}
+
+.bitbtn{
+    width: 44px;
+    height:44px;
+    border: 1px solid #666;
+    background: #eee;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.sign{
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+.line{
+    width: 180px;
+    height: 2px;
+    background: #333;
+    margin: 12px auto 6px;
+}
+
+.bitbox{
+    width: 44px;
+    height: 44px;
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.result{
+    flex-direction: row;
+}
+
